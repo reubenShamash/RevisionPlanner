@@ -2,7 +2,12 @@
   "expo": {
     "name": "RevisionPlanner",
     "slug": "RevisionPlanner",
-    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "8af40e60-b769-4200-a964-ca35860efc63"
+      }
+    },
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -13,7 +18,12 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aronshamash.catchup",
+      "buildNumber": "2",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
